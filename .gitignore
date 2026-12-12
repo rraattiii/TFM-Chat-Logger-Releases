@@ -1,0 +1,9 @@
+*.exe
+*.zip
+*.sqlite*
+*.db*
+*.log
+*.bak
+*.pdb
+*.dll
+Thumbs.db
